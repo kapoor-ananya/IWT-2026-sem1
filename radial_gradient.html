@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grad1{
+            height: 300px;
+            width: 400px;
+            background-color: red;
+            background-image: radial-gradient(closest-side at 70% 60%, red, orange, black);
+        }
+
+        #grad2{
+            height: 150px;
+            width: 200px;
+            background-image: repeating-radial-gradient(red, orange, green);
+        }
+
+        #grad3{
+            height: 300px;
+            width:500px;
+            background-image: conic-gradient(red, orange, green);
+        }
+
+        #grad4{
+            height: 200px;
+            width: 450px;
+            background-image: repeating-conic-gradient(red 0deg 10deg, yellow 10deg 20deg, blue 20deg 30deg);
+            border-radius: 50%;
+        }
+
+        #grad5{
+            height: 200px;
+            width: 400px;
+            background-image: conic-gradient(red 0deg, red 90deg, orange 90deg, orange 180deg, green 180deg, green 270deg, blue 270deg, blue 360deg);
+            border-radius: 50%;
+        }
+
+        #grad6{
+            height: 200px;
+            width: 400px;
+            background-image: conic-gradient(red, orange, green, blue);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div id="grad1">
+    </div>
+    <br><br><br>
+    <div id="grad2">
+    </div>
+    <br><br><br>
+    <div id="grad3"></div>
+    <br><br><br>
+    <div id="grad4"></div>
+    <br><br><br>
+    <div id="grad5"></div>
+        <br><br><br>
+    <div id="grad6"></div>
+</body>
+</html>

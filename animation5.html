@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <style>
+        div {
+            height: 100px;
+            width: 100px;
+            background-color: violet;
+            border-radius: 100px;
+            animation: zigzag 5s linear infinite;
+        }
+
+        @keyframes zigzag {
+            0% {
+                transform: translate(0px, 0px);
+            }
+            25% {
+                transform: translate(250px, 540px);
+            }
+            50% {
+                transform: translate(540px, 0px);
+            }
+            75% {
+                transform: translate(1000px, 540px);
+            }
+            100% {
+                transform: translate(1200px, 0px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>
